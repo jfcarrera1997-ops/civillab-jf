@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix Remix Remix Remix Remix CivilLab - Control de Calidad en Ingeniería Civil",
+  "description": "Suite de cálculo para control de calidad en ingeniería civil: Humedad (ASTM D2216), Granulometría (ASTM C136), Resistencia de Cilindros (ASTM C39) y Cono de Abrams (ASTM C143).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

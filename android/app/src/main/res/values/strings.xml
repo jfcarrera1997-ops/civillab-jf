@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Civil Lab</string>
+    <string name="title_activity_main">Civil Lab</string>
+    <string name="package_name">com.jfch.civillab</string>
+    <string name="custom_url_scheme">com.jfch.civillab</string>
+</resources>

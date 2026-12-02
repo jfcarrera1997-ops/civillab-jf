@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="maskable-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Full bleed solid background for maskable (no corner radius) -->
+  <rect width="512" height="512" fill="url(#maskable-bg)"/>
+
+  <!-- Inner safe zone (within center 80% / 400px circle) -->
+  <g transform="translate(85, 85) scale(0.67)">
+    <!-- Shield / Foundation base -->
+    <path d="M256 36 L430 96 C430 256 350 376 256 426 C162 376 82 256 82 96 Z" fill="#1e293b" stroke="#334155" stroke-width="14" opacity="0.9"/>
+
+    <!-- Hard Hat dome -->
+    <path d="M156 220 C156 140 200 95 256 95 C312 95 356 140 356 220 Z" fill="url(#primary)"/>
+    <!-- Hard Hat brim -->
+    <path d="M126 220 C126 215 130 210 140 210 L372 210 C382 210 386 215 386 220 C386 230 376 238 356 242 L156 242 C136 238 126 230 126 220 Z" fill="#047857"/>
+    <!-- Hard Hat top ridge -->
+    <path d="M244 95 L268 95 L272 210 L240 210 Z" fill="#34d399"/>
+
+    <!-- Cylinder / Compaction test pillar in center -->
+    <g transform="translate(206, 255)">
+      <!-- Cylinder top ellipse -->
+      <ellipse cx="50" cy="15" rx="42" ry="12" fill="#38bdf8"/>
+      <!-- Cylinder body -->
+      <path d="M8 15 L8 95 C8 102 26 108 50 108 C74 108 92 102 92 95 L92 15 Z" fill="#0284c7"/>
+      <!-- Cylinder bottom cap highlight -->
+      <ellipse cx="50" cy="95" rx="42" ry="12" fill="#0369a1"/>
+      <!-- ASTM stress lines -->
+      <path d="M30 45 L70 45 M22 62 L78 62 M32 78 L68 78" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+      <!-- Compressive load arrow top -->
+      <path d="M50 -15 L50 2 M42 -5 L50 3 L58 -5" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Lab Checkmark / Quality Seal badge -->
+    <circle cx="345" cy="330" r="38" fill="#10b981" stroke="#0f172a" stroke-width="8"/>
+    <path d="M332 330 L341 339 L359 321" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
